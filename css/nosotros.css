@@ -1,0 +1,178 @@
+.about-container {
+    position: relative;
+}
+.about-body-container {
+    text-align: center;
+    max-width: 120rem;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 4rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.8rem 2rem rgba(0, 0, 0, 0.15);
+}
+
+.about-body-container img {
+    width: 100%;
+    max-width: 45rem;
+    height: 25rem;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: -12rem;
+    border-radius: 1rem;
+}
+
+.title-container {
+    width: 100%;
+    color: #f5f5f5; 
+    background-color: #0d2c52;
+    text-align: center;
+    font-size: 2.5rem;
+    width: 100%;
+    height: 25rem;
+    padding: 5rem;
+}
+
+.about-container h3 {
+    color: #0d2c52;
+    text-align: center;
+    font-size: 3rem;
+    padding: 5rem 0;
+}
+
+.text-body {
+    padding: 2rem 0 10rem 0;
+    max-width: 80rem;
+    margin: 0 auto;
+    text-align: justify;
+    line-height: 3rem;
+}
+
+.whatsapp-icon {
+    position: fixed;
+    bottom: 3rem;
+    right: 3rem;
+    z-index: 1000;
+    width: 6rem;
+    height: 6rem;
+    transition: transform 0.3s;
+}
+
+.whatsapp-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.whatsapp-icon:hover {
+    transform: scale(1.1);
+}
+
+.mision-vision-valores {
+    background-color: #0d2c52;
+    padding: 8rem 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.mvv-container {
+    max-width: 120rem;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 4rem;
+    color: #ffffff;
+}
+
+.mvv-item {
+    text-align: left;
+}
+
+.mvv-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.mvv-icon {
+    width: 5rem;
+    height: 5rem;
+    filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(93deg) brightness(103%) contrast(103%);
+}
+
+.mvv-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.mvv-text {
+    font-size: 1.6rem;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.mvv-list {
+    list-style: none;
+    padding: 0;
+    font-size: 1.6rem;
+    line-height: 2.2;
+}
+
+.ventajas {
+    background-color: #f5f5f5;
+    padding: 8rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.ventajas-container {
+    max-width: 120rem;
+    width: 100%;
+}
+
+.ventajas-title {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #0d2c52;
+    margin-bottom: 5rem;
+}
+
+.ventaja-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 3rem;
+    justify-content: center;
+}
+
+.ventaja-card {
+    background-color: #ffffff;
+    border: 1px solid #c9c9c9;
+    border-radius: 0.8rem;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.ventaja-card:hover {
+    transform: translateY(-0.5rem);
+    border-color: #0d2c52;
+}
+
+.ventaja-icon {
+    width: 6rem;
+    margin-bottom: 2rem;
+}
+
+.ventaja-text {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #0d2c52;
+    line-height: 1.3;
+}

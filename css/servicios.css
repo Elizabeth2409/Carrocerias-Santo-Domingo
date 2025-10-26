@@ -1,0 +1,287 @@
+.about-title {
+    font-size: 3.2rem;
+    font-weight: 600;
+    color: #0d2c52;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    display: inline-block;
+    position: relative;
+}
+
+.services {
+    background-color: #f5f5f5; 
+    padding: 2rem 2rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.services-container {
+    max-width: 100rem; 
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem; 
+}
+
+.service-card {
+    padding: 3rem;
+    border-radius: 1rem;
+    box-shadow: 0 0.8rem 1.5rem rgba(0, 0, 0, 0.1);
+    border: 1px solid #e0e0e0; 
+    scroll-margin-top: 10rem;
+}
+
+
+.service-fabricacion {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.service-fabricacion .service-title {
+    color: #0d2c52;
+}
+
+
+.service-pintura {
+    background-color: #0d2c52;
+    color: #ffffff;
+}
+
+.service-pintura .service-title {
+    color: #ffffff;
+}
+
+.service-reparation {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.service-reparation .service-title {
+    color: #0d2c52;
+}
+
+
+.service-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid; 
+}
+
+.service-fabricacion .service-header {
+    border-bottom-color: #e0e0e0; 
+}
+
+.service-pintura .service-header {
+    border-bottom-color: rgba(255, 255, 255, 0.2); 
+}
+
+.service-reparation .service-header {
+    border-bottom-color: rgba(158, 15, 15, 0.2); 
+}
+.service-icon {
+    width: 5.5rem;
+    height: 5.5rem;
+    object-fit: contain;
+}
+
+.service-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.service-subtitle {
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin-top: 0.5rem;
+    line-height: 1.4;
+}
+
+.service-includes-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.service-includes-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 2rem;
+}
+
+.includes-col {
+    list-style: none;
+    padding: 0;
+}
+
+.includes-col li {
+    font-size: 1.5rem;
+    line-height: 5rem;
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+}
+
+.check-icon {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-right: 1rem;
+    color: #0d2c52; 
+}
+
+.service-pintura .check-icon {
+    color: #ffffff; 
+}
+
+
+.eleccion {
+    background-color: #f5f5f5;
+    padding: 2rem 2rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.eleccion-container {
+    max-width: 120rem;
+    width: 100%;
+}
+
+.eleccion-title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #0d2c52;
+    margin-bottom: 4rem;
+    position: relative;
+    display: inline-block;
+}
+
+
+.eleccion-title::after {
+    content: "";
+    position: absolute;
+    bottom: -0.8rem;
+    left: 0;
+    width: 100%; 
+    height: 0.3rem;
+    background-color: #0d2c52;
+    border-radius: 1rem;
+}
+
+.opciones-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 2rem;
+    margin-bottom: 6rem;
+}
+
+.opcion-card {
+    border-radius: 0.8rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border: 1px solid #ccc;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-dark {
+    background-color: #191919;
+    color: #ffffff;
+    justify-content: space-between;
+    text-align: left;
+}
+
+.opcion-features,
+.opcion-description {
+    font-size: 1.5rem;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    padding-top: 2rem;
+    position: relative;
+}
+
+.opcion-features {
+    list-style: none;
+    padding-left: 0;
+}
+
+.opcion-features::before,
+.opcion-description::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.opcion-name {
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.opcion-recomendado {
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: #4CAF50;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+
+
+.card-cotizar {
+    background-color: #191919;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.eleccion-container .opciones-grid:first-of-type {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.opcion-cotizar-text {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+}
+
+.opcion-cotizar-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    line-height: 1.2;
+}
+
+.btn-cotizar-opcion {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #0d2c52;
+    border: 2px solid #ffffff;
+    padding: 1rem 2rem;
+    border-radius: 0.5rem;
+    font-size: 1.6rem;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-cotizar-opcion:hover {
+    background-color: #ffffff;
+    color: #0d2c52;
+}
